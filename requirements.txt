@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+pyecharts==1.9.1
+scikit-learn
+plotly
+# prophet   # 暂时注释掉，避免安装超时导致整体失败
